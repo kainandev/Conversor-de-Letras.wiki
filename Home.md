@@ -13,7 +13,13 @@
 
  A transcrição pode ser feita da seguinte forma:
 
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/A.png) =  **A**.
+### Letras:
+
+ ![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/A.png) =  **A**.
+
+ ![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/B.png) =  **B**.
+
+ ![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/C.png) =  **C**.
 
 ![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/A.png) =  **A**.
 
