@@ -41,7 +41,8 @@
 >
 > Toda letra repetida em uma palavra deve haver esse sinal, esse sinal deve ser colocado respectivamente após a segunda letra repetida na mesma palavra.
 >
-> Ex:
+> **Ex:**
+> 
 >  `Test_e_` (Onde possuir "_" o caractere deve ser aplicado).
 
 
@@ -50,12 +51,16 @@
 > Esse caractere é usado para indicar um pausa/interrupção brusca na fala, ou na frase em que se foi colocado, mas não substitui a ","(Virgula).
 
 
->  ![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/^.png)  [Nome: Bidobre (**Bi** + **dobre**)].
+>  ![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/^.png)  [Nome: Sobjun (**Sob**repor + **jun**ção)].
 >
 > É colocado quando há a junção de NH, CH, LH, substituindo somente a letra "H" no caso.
+> 
+> **Ex:**
 >
-> Ex:
->  `Test_e_` (Onde possuir "_" o caractere deve ser aplicado).
+>  Antes: `Achar, Achado, Alinhado, Ilhado` (Onde possuir "^" o caractere deve ser aplicado).
+>
+>  Depois: `Ac^ar, Ac^ado, Alin^ado, Il^ado` (Onde possuir "^" o caractere deve ser aplicado).
+>
 
 
 ***
