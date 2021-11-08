@@ -15,6 +15,10 @@
 
 ![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/A.png) =  **A**.
 
+![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/A.png) =  **A**.
+
+![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/A.png) =  **A**.
+
 ### Regras gramaticais:
 
 
