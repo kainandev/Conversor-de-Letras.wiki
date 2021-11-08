@@ -23,58 +23,6 @@
 
 **Imagem acima segue a sequencia: ABCDEFGHIJKLMNOPPQRSTUVWXYZ**
 
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/A.png) =  **A**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/B.png) =  **B**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/C.png) =  **C**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/D.png) =  **D**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/E.png) =  **E**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/F.png) =  **F**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/G.png) =  **G**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/H.png) =  **H**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/I.png) =  **I**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/J.png) =  **J**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/K.png) =  **K**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/L.png) =  **L**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/M.png) =  **M**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/N.png) =  **N**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/O.png) =  **O**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/P.png) =  **P**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/Q.png) =  **Q**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/R.png) =  **R**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/S.png) =  **S**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/T.png) =  **T**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/U.png) =  **U**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/V.png) =  **V**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/W.png) =  **W**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/X.png) =  **X**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/Y.png) =  **Y**.
-
-![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/Z.png) =  **Z**.
-
 ### Números:
 
  Os números nesse idioma são ainda discutíveis, já que pode ser opcional, já que mundialmente é utilizado os algarismos numéricos arábicos.
@@ -88,6 +36,26 @@
 ![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/Sinais.png)
 
 ### Regras gramaticais:
+
+>  ![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/_.png)  [Nome: Bidobre (**Bi** + **dobre**)].
+>
+> Toda letra repetida em uma palavra deve haver esse sinal, esse sinal deve ser colocado respectivamente após a segunda letra repetida na mesma palavra.
+>
+> Ex:
+>  `Test_e_` (Onde possuir "_" o caractere deve ser aplicado).
+
+
+>  ![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/,.png)  [Nome: Silinter (**Si**lêncio + **inter**rupção)].
+>
+> Esse caractere é usado para indicar um pausa/interrupção brusca na fala, ou na frase em que se foi colocado, mas não substitui a ","(Virgula).
+
+
+>  ![](https://github.com/Na18k/Conversor-de-Letras/blob/main/Imagens%20Wiki/^.png)  [Nome: Bidobre (**Bi** + **dobre**)].
+>
+> É colocado quando há a junção de NH, CH, LH, substituindo somente a letra "H" no caso.
+>
+> Ex:
+>  `Test_e_` (Onde possuir "_" o caractere deve ser aplicado).
 
 
 ***
